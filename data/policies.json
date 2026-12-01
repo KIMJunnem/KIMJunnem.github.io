@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T12:28:57+09:00",
-  "policy_count": 454,
+  "updated_at": "2026-12-01T19:59:10+09:00",
+  "policy_count": 450,
   "sources": [
     "경기민원24",
     "광주청년통합플랫폼",
@@ -26,7 +26,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=853",
       "review_required": false,
       "value_score": 20,
-      "checked_at": "2026-11-30T12:27:18+09:00"
+      "checked_at": "2026-12-01T19:58:07+09:00"
     },
     {
       "id": "gov24-88f73778563d4e1fcf",
@@ -45,6 +45,23 @@
       "value_score": 19,
       "source_updated_at": "20260806095546",
       "service_id": "307000000113"
+    },
+    {
+      "id": "auto-f078f130e48e14bc1d",
+      "title": "접수중 2027년 경기 아이키움지원금 > 2026.12.01(화) ~ 2026.12.15 (화) 온라인 접수",
+      "region": "전남광주통합특별시",
+      "category": "금융",
+      "status": "신청가능",
+      "summary": "혜택: 이 축소 등 변경될 수 있습니다. 신청하기 키보드 보안 프로그램 적용 ※ 안전한 경기민원24 서비스 이용을 위해 키보드 보안 프로그램 적용을 권장합니다. 사업정보 선택됨 FAQ",
+      "eligibility": "신청대상자 ○ (지원기준) 경기도내 생후 24개월~47개월 아동을 부모의 맞벌이·다자녀 등 양육공백 발생 가정 - (연령기준) 돌봄활동 월 기준 아동 연령 생후 24개월~47개월 - (소득기준) 중위소득 150% 이하 가정(맞벌이가정은 부부 합산소득의 25% 경감) - (주소기준) 신청일 기준 양육자(부 또는 모)와 아동이 사업 시·군 주소 거주자 - (돌봄시간) 월 30시간 이상 돌봄 수행",
+      "benefit": "이 축소 등 변경될 수 있습니다. 신청하기 키보드 보안 프로그램 적용 ※ 안전한 경기민원24 서비스 이용을 위해 키보드 보안 프로그램 적용을 권장합니다. 사업정보 선택됨 FAQ",
+      "period": "(1일~15일) 내) 신청인,",
+      "apply_method": "은? ❍ 관할 읍·면·동",
+      "source_name": "경기민원24",
+      "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=931",
+      "review_required": false,
+      "value_score": 18,
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "gov24-4cfc82d8036322a82f",
@@ -403,24 +420,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=803",
       "review_required": false,
       "value_score": 11,
-      "checked_at": "2026-11-30T12:27:28+09:00"
-    },
-    {
-      "id": "auto-173097849fa2504f81",
-      "title": "접수중 경기도 희망보듬이 모집 > 상시 접수 온라인 접수 오프라인 접수",
-      "region": "경기",
-      "category": "금융",
-      "status": "신청가능",
-      "summary": "혜택: 지원 내용 ㅇ 활동기간 : 최초 위촉일로부터 2년(연임 가능) ㅇ 주요역할 - 주변에 복지 위기가 예상되는 대상자를 상시적으로 발굴·제보 - 복지사각지대 위기가구에 대한 경기도 긴급복지 위기상담 콜센터 제보 ⦁ 경기도 긴급복지 핫라인 (☎ 010-4419-7722) ⦁ 경기도 긴급복지 위기상담 콜센터 (☎ 031-120)",
-      "eligibility": "신청대상자 ㅇ 경기도 희망보듬이 - 현행 복지사각지대 발굴체계가 포착하지 못하는 위기 사례 재발방지와 위기도민의 복지권 보장을 위하여, 경기도에서 민관협력을 기초로 구축·운영하는 인적안전망-복지사각지대 상시 발굴·제보체계 ※ 위촉권자 : 경기도지사 ㅇ 신청자격 - 경기도민 또는 경기도에 사업장을 두고 근무하는 사람 등 (경기도 내 어려운 이웃에 관심을 갖고 발굴·제보에 참여할 의사가 있는 사",
-      "benefit": "지원 내용 ㅇ 활동기간 : 최초 위촉일로부터 2년(연임 가능) ㅇ 주요역할 - 주변에 복지 위기가 예상되는 대상자를 상시적으로 발굴·제보 - 복지사각지대 위기가구에 대한 경기도 긴급복지 위기상담 콜센터 제보 ⦁ 경기도 긴급복지 핫라인 (☎ 010-4419-7722) ⦁ 경기도 긴급복지 위기상담 콜센터 (☎ 031-120)",
-      "period": "상시 접수 온라인 접수 오프라인 접수 ‘크롬’ 또는 ‘엣지‘ 브라우저로 신청 권장 신청하기 키",
-      "apply_method": "온라인 접수 오프라인 접수 ‘크롬’ 또는 ‘엣지‘ 브라우저로 신청 권장 신청하기 키보드 보안 프로그램 적용 ※ 안전한 경기민원24 서비스 이용을 위해 키보드 보안 프로그램 적용을 권장합니다",
-      "source_name": "경기민원24",
-      "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=838",
-      "review_required": false,
-      "value_score": 11,
-      "checked_at": "2026-11-30T12:27:28+09:00"
+      "checked_at": "2026-12-01T19:58:15+09:00"
     },
     {
       "id": "gov24-dee88cee1e0f31c728",
@@ -1301,7 +1301,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=929",
       "review_required": false,
       "value_score": 9,
-      "checked_at": "2026-11-30T12:27:28+09:00"
+      "checked_at": "2026-12-01T19:58:13+09:00"
     },
     {
       "id": "auto-4b62362ffd2e968225",
@@ -1318,7 +1318,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=945",
       "review_required": false,
       "value_score": 9,
-      "checked_at": "2026-11-30T12:27:25+09:00"
+      "checked_at": "2026-12-01T19:58:11+09:00"
     },
     {
       "id": "gov24-2cd6faf831f74bc667",
@@ -3387,7 +3387,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=867",
       "review_required": false,
       "value_score": 17,
-      "checked_at": "2026-11-30T12:27:24+09:00"
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "gov24-30c9abad014fd51946",
@@ -3512,7 +3512,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=939",
       "review_required": false,
       "value_score": 11,
-      "checked_at": "2026-11-30T12:27:28+09:00"
+      "checked_at": "2026-12-01T19:58:13+09:00"
     },
     {
       "id": "auto-da76cf72bf4d183821",
@@ -3529,7 +3529,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=854",
       "review_required": false,
       "value_score": 10,
-      "checked_at": "2026-11-30T12:27:29+09:00"
+      "checked_at": "2026-12-01T19:58:13+09:00"
     },
     {
       "id": "gov24-c52a5075b5f9cf9558",
@@ -3654,7 +3654,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=936",
       "review_required": false,
       "value_score": 8,
-      "checked_at": "2026-11-30T12:27:29+09:00"
+      "checked_at": "2026-12-01T19:58:13+09:00"
     },
     {
       "id": "gov24-d6ed0436f5ec4db48a",
@@ -3761,7 +3761,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": false,
       "value_score": 6,
-      "checked_at": "2026-11-30T12:27:16+09:00"
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3778,7 +3778,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": false,
       "value_score": 6,
-      "checked_at": "2026-11-30T12:27:16+09:00"
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "gov24-8c0d2b4c13a58d0f73",
@@ -3849,7 +3849,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 13,
-      "checked_at": "2026-11-30T12:27:13+09:00"
+      "checked_at": "2026-12-01T19:58:02+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3866,7 +3866,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 11,
-      "checked_at": "2026-11-30T12:27:13+09:00"
+      "checked_at": "2026-12-01T19:58:02+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3883,7 +3883,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 9,
-      "checked_at": "2026-11-30T12:27:15+09:00"
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3900,7 +3900,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 9,
-      "checked_at": "2026-11-30T12:27:15+09:00"
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3917,7 +3917,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 7,
-      "checked_at": "2026-11-30T12:27:15+09:00"
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3934,7 +3934,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 7,
-      "checked_at": "2026-11-30T12:27:15+09:00"
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3951,7 +3951,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 6,
-      "checked_at": "2026-11-30T12:27:16+09:00"
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3968,7 +3968,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 3,
-      "checked_at": "2026-11-30T12:27:23+09:00"
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3985,7 +3985,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 3,
-      "checked_at": "2026-11-30T12:27:23+09:00"
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -4002,7 +4002,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 2,
-      "checked_at": "2026-11-30T12:27:26+09:00"
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "real-jngj-cert",
@@ -4034,7 +4034,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 19,
-      "checked_at": "2026-11-30T12:27:13+09:00"
+      "checked_at": "2026-12-01T19:58:02+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -4051,7 +4051,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 4,
-      "checked_at": "2026-11-30T12:27:20+09:00"
+      "checked_at": "2026-12-01T19:58:08+09:00"
     },
     {
       "id": "auto-7de8cc85ba959a7eda",
@@ -4067,8 +4067,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2019652",
       "review_required": false,
-      "value_score": 8,
-      "checked_at": "2026-11-30T12:27:26+09:00"
+      "value_score": 7,
+      "checked_at": "2026-12-01T19:58:12+09:00"
     },
     {
       "id": "auto-daf15f0bf69fc65b4b",
@@ -4084,25 +4084,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2019387",
       "review_required": false,
-      "value_score": 7,
-      "checked_at": "2026-11-30T12:27:20+09:00"
-    },
-    {
-      "id": "auto-9defeca05665f6d2fa",
-      "title": "'더 아름다운 결혼식' 예비부부에 500만 원 상당 결혼반지 지원",
-      "region": "서울",
-      "category": "주거",
-      "status": "신청가능",
-      "summary": "2027년 예약자 대상, 30일까지 신청…10쌍 선정 서울시가 결혼예물 전문 브랜드 오르시아(ORSIA)와 손잡고, 서울시 ‘더 아름다운 결혼식’ 2027년 예식 예약자 중 예비부부 10쌍에게 500만 원 상당의 결혼반지를 지원한다. 결혼반지는 예비부부라면 필수적으로 고려하는 품목이지만 적지 않은 비용이 드는 만큼 결혼 준비 과정에서 부담이 큰 항목 중 하나다. 서울시는 예식 공간 지원에 이어 예물 마련까지 기업과 함께 도와 예비부부의 결혼 준비 부담을 실질적으",
-      "eligibility": "공식 공고에서 자격 확인",
-      "benefit": "서울시 - 내 손안에 서울 본문 바로가기 뉴스룸 내 손안에 서울 주요 서비스 바로 가기\" 뉴스 영상 매거진 어린이신문 공모전 이벤트 검색창 열기 메뉴 전체보기 통합검색 통합검색 검색 통합검색 닫기 뉴스 주요 서비스 바로 가기 기획·이슈 분야별 뉴스 비주얼 뉴스 우리동네 뉴스 시민기자 뉴스 팩트브리핑 맞춤 뉴스 레터구독 뉴스 서비스 바로 가기 뉴스 최신 뉴스 뉴스레터 모아보기 맞춤 뉴스 기획·",
-      "period": "2026.11.4.~11.30. ○ 신청자격 : 서울시 ‘더 아름다운 결혼식’ 2027년 예식 예약자 ○ 선정발표 : 2026년 12월 15일 (‘더 아름다운 결혼식’ 누리집 게시 및 개별 안내) ○",
-      "apply_method": "신청방법 : 구글폼 을 통한 사연 접수 ○ 선정방식 : 서울시와 오르시아 공동 심사로 선정 ○ 누리집 : 더 아름다운 결혼식 기사 관련 태그 태그 #결혼 #공공예식장 #더아름다운결혼식 #오르시아 #결혼반지 좋아요 8 트위터 페이스북 카카오톡 함께 보면 좋은 뉴스 니가 좋아",
-      "source_name": "내 손안에 서울",
-      "url": "https://mediahub.seoul.go.kr/archives/2019978",
-      "review_required": false,
-      "value_score": 7,
-      "checked_at": "2026-11-30T12:27:26+09:00"
+      "value_score": 6,
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "auto-62d6ce9498bc0e039a",
@@ -4118,8 +4101,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2018851",
       "review_required": true,
-      "value_score": 7,
-      "checked_at": "2026-11-30T12:27:20+09:00"
+      "value_score": 6,
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "real-gg-youth-futureplus",
@@ -7251,40 +7234,6 @@
       "service_id": "323000000135"
     },
     {
-      "id": "auto-fbea828685095d6240",
-      "title": "복지서비스 상세 정보(한국사회보장정보원)",
-      "region": "서울",
-      "category": "복지",
-      "status": "확인필요",
-      "summary": "한국사회보장정보원에서 제공하는 지자체복지서비스 상세조회 API 중 서울특별시 및 자치구에서 제공하는 복지서비스 정보를 선별하여 제공하는 데이터입니다. 본 데이터는 서비스별 지원대상, 선정기준, 지원내용, 신청방법, 담당기관 등 상세 정보를 포함하고 있어 시민이 본인의 조건에 맞는 복지서비스를 확인하고 신청 절차를 이해하는 데 활용할 수 있습니다. 또한 복지정책 분석, 맞춤형 복지서비스 추천, 지역별 복지 수준 비교, 복지 안내 서비스 구축 등 다양한 분야에서 활",
-      "eligibility": ", 선정기준,",
-      "benefit": ", 신청방법, 담당기관 등 상세 정보를 포함하고 있어 시민이 본인의 조건에 맞는 복지서비스를 확인하고 신청 절차를 이해하는 데 활용할 수 있습니다. 또한 복지정책 분석, 맞춤형 복지서비스 추천, 지역별 복지 수준 비교, 복지 안내 서비스 구축 등 다양한 분야에서 활용이 가능합니다. 해당 API는 복지로 기반으로 제공되며 서비스별 세부 조건과",
-      "period": "공식 공고 확인",
-      "apply_method": ", 담당기관 등 상세 정보를 포함하고 있어 시민이 본인의 조건에 맞는 복지서비스를 확인하고 신청 절차를 이해하는 데 활용할 수 있습니다. 또한 복지정책 분석, 맞춤형 복지서비스 추천, 지역별 복지 수준 비교, 복지 안내 서비스 구축 등 다양한 분야에서 활용이 가능합니다. 해당 API는 복지로 기반으로 제공되며 서비스별 세",
-      "source_name": "서울 열린데이터광장",
-      "url": "/dataList/OA-23014/S/1/datasetView.do",
-      "review_required": true,
-      "value_score": 2,
-      "checked_at": "2026-11-30T12:27:23+09:00"
-    },
-    {
-      "id": "auto-45f606960852388d7a",
-      "title": "복지서비스 목록 정보(한국사회보장정보원)",
-      "region": "서울",
-      "category": "복지",
-      "status": "확인필요",
-      "summary": "한국사회보장정보원에서 제공하는 지자체복지서비스 목록조회 API 중 서울특별시 관련 복지서비스 정보를 선별하여 제공하는 데이터입니다. 서울시 및 자치구에서 운영하는 복지서비스의 서비스명, 소관 지자체, 생애주기, 대상자, 서비스 분야, 지원내용 등 목록 정보를 확인할 수 있으며, 시민 맞춤형 복지서비스 안내, 복지정책 분석, 지역별 복지서비스 비교, 복지정보 검색 서비스 구축 등에 활용할 수 있습니다. 원천 API는 복지로 기반의 지자체 복지서비스 정보를 제공하며",
-      "eligibility": ", 선정기준,",
-      "benefit": "등 목록 정보를 확인할 수 있으며, 시민 맞춤형 복지서비스 안내, 복지정책 분석, 지역별 복지서비스 비교, 복지정보 검색 서비스 구축 등에 활용할 수 있습니다. 원천 API는 복지로 기반의 지자체 복지서비스 정보를 제공하며, 목록조회와 상세조회 기능을 통해",
-      "period": "공식 공고 확인",
-      "apply_method": "등 세부 정보 확인이 가능합니다.",
-      "source_name": "서울 열린데이터광장",
-      "url": "/dataList/OA-23013/S/1/datasetView.do",
-      "review_required": true,
-      "value_score": 2,
-      "checked_at": "2026-11-30T12:27:23+09:00"
-    },
-    {
       "id": "auto-e9e4e25fe686c7507a",
       "title": "720만 원' 무주택 출산가구 주거비 지원…",
       "region": "서울",
@@ -7298,8 +7247,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2018691",
       "review_required": true,
-      "value_score": 24,
-      "checked_at": "2026-11-30T12:27:29+09:00"
+      "value_score": 27,
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-003cc1f1a1fe01888d",
@@ -7315,8 +7264,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2019098",
       "review_required": true,
-      "value_score": 17,
-      "checked_at": "2026-11-30T12:27:15+09:00"
+      "value_score": 16,
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-5367ec69a4906a73f9",
@@ -7332,25 +7281,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020022",
       "review_required": true,
-      "value_score": 8,
-      "checked_at": "2026-11-30T12:27:20+09:00"
-    },
-    {
-      "id": "auto-3ddd7b947e3210e795",
-      "title": "대기업 협력은 마곡, 콘텐츠 창업은 창동! 창업허브 2곳 입주기업 모집",
-      "region": "전남광주통합특별시",
-      "category": "주거",
-      "status": "확인필요",
-      "summary": "마곡 M+ 11.13까지, 창동 11.30까지 모집 대기업과의 기술협력을 희망하는 스타트업부터 문화·콘텐츠 분야에서 사업을 확장하려는 창업기업까지, 서울시가 기업의 특성에 맞는 창업공간 입주 기회를 제공한다. 서울시는 서울창업허브 M+와 서울창업허브 창동에서 총 25개 스타트업을 모집한다. 이번 모집은 마곡산업단지의 대기업·연구기관 협력 기반을 갖춘 서울창업허브 M+와 문화·창조산업 분야 창업을 지원하는 서울창업허브 창동에서 각각 진행된다. 선정된 기업에는 독립",
-      "eligibility": "은 창업 7년 미만 기업으로, 신산업 창업 분야는 10년 미만까지 지원할 수 있다",
-      "benefit": "M+는 기술기업 대상 협력·보육을, 창동은 문화·창조산업 기업의 사업화·투자연계를 지원하며, 최종 결과는 12월 중 개별 안내된다.",
-      "period": "2026.11.16.~11.30. ○ 접수방법 : 스타트업 플러스 누리집 통한 온라인 접수 ○ 모집규모 : 최대 4개사 ○",
-      "apply_method": "스타트업 플러스 누리집 통한 온라인 접수 ○ 모집규모 : 최대 4개사 ○",
-      "source_name": "내 손안에 서울",
-      "url": "https://mediahub.seoul.go.kr/archives/2019977",
-      "review_required": true,
-      "value_score": 8,
-      "checked_at": "2026-11-30T12:27:21+09:00"
+      "value_score": 7,
+      "checked_at": "2026-12-01T19:58:08+09:00"
     },
     {
       "id": "auto-82bacc88ae2d1c77af",
@@ -7366,8 +7298,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2018622",
       "review_required": true,
-      "value_score": 7,
-      "checked_at": "2026-11-30T12:27:23+09:00"
+      "value_score": 6,
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "auto-727e8af5f0fef80670",
@@ -7383,25 +7315,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020188",
       "review_required": true,
-      "value_score": 20,
-      "checked_at": "2026-11-30T12:27:16+09:00"
-    },
-    {
-      "id": "auto-92648aa3e3dcd43b00",
-      "title": "FC서울 우승턱 쏜다! 다자녀 가족 100가구 무료 초청…25일 신청",
-      "region": "서울",
-      "category": "주거",
-      "status": "확인필요",
-      "summary": "11월 25일 ‘탄생육아 몽땅정보통’ 접수 10년 만에 K리그1 정상에 오른 FC서울이 우승의 기쁨을 다자녀 가족과 함께 나눈다. 서울시는 다자녀 가족 100가구(약 400명)에게 축구 경기 무료 관람 기회를 선물하고, 둘째 아이를 임신 중인 예비 다자녀 가족까지 초청 대상을 넓혔다. 서울시는 FC서울과 함께 11월 28일 오후 2시 서울월드컵경기장에서 열리는 FC서울과 대전하나시티즌의 K리그1 홈경기에 서울 거주 다자녀 가족 100가구를 초대한다. 이번 행사는",
-      "eligibility": "12만→17만명 확대 내 손안에 서울 넷이라서 행복합니다",
-      "benefit": "선정되지 못한 신청자와 현장 방문 가족은 입장권을 최대 50% 할인받을 수 있다.",
-      "period": "공식 공고 확인",
-      "apply_method": "신청 방법 : 탄생육아 몽땅 정보통 → 정보마당 → 공지사항 접속 후 네이버 폼 신청 접수 ○ 신청 일자 : 2026",
-      "source_name": "내 손안에 서울",
-      "url": "https://mediahub.seoul.go.kr/archives/2020139",
-      "review_required": true,
-      "value_score": 15,
-      "checked_at": "2026-11-30T12:27:18+09:00"
+      "value_score": 19,
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-3d206e9b6082724f9a",
@@ -7418,7 +7333,24 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020029",
       "review_required": true,
       "value_score": 14,
-      "checked_at": "2026-11-30T12:27:16+09:00"
+      "checked_at": "2026-12-01T19:58:05+09:00"
+    },
+    {
+      "id": "auto-92648aa3e3dcd43b00",
+      "title": "FC서울 우승턱 쏜다! 다자녀 가족 100가구 무료 초청…25일 신청",
+      "region": "서울",
+      "category": "주거",
+      "status": "확인필요",
+      "summary": "11월 25일 ‘탄생육아 몽땅정보통’ 접수 10년 만에 K리그1 정상에 오른 FC서울이 우승의 기쁨을 다자녀 가족과 함께 나눈다. 서울시는 다자녀 가족 100가구(약 400명)에게 축구 경기 무료 관람 기회를 선물하고, 둘째 아이를 임신 중인 예비 다자녀 가족까지 초청 대상을 넓혔다. 서울시는 FC서울과 함께 11월 28일 오후 2시 서울월드컵경기장에서 열리는 FC서울과 대전하나시티즌의 K리그1 홈경기에 서울 거주 다자녀 가족 100가구를 초대한다. 이번 행사는",
+      "eligibility": "12만→17만명 확대 내 손안에 서울 넷이라서 행복합니다",
+      "benefit": "선정되지 못한 신청자와 현장 방문 가족은 입장권을 최대 50% 할인받을 수 있다.",
+      "period": "공식 공고 확인",
+      "apply_method": "신청 방법 : 탄생육아 몽땅 정보통 → 정보마당 → 공지사항 접속 후 네이버 폼 신청 접수 ○ 신청 일자 : 2026",
+      "source_name": "내 손안에 서울",
+      "url": "https://mediahub.seoul.go.kr/archives/2020139",
+      "review_required": true,
+      "value_score": 14,
+      "checked_at": "2026-12-01T19:58:08+09:00"
     },
     {
       "id": "auto-bed42b0dbabb2f47b7",
@@ -7434,8 +7366,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020169",
       "review_required": true,
-      "value_score": 11,
-      "checked_at": "2026-11-30T12:27:18+09:00"
+      "value_score": 10,
+      "checked_at": "2026-12-01T19:58:08+09:00"
     },
     {
       "id": "auto-57a4636c14a5f4357e",
@@ -7451,8 +7383,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2019138",
       "review_required": true,
-      "value_score": 9,
-      "checked_at": "2026-11-30T12:27:18+09:00"
+      "value_score": 8,
+      "checked_at": "2026-12-01T19:58:07+09:00"
     },
     {
       "id": "auto-5dbc5e0e7fb214f7b9",
@@ -7468,8 +7400,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020094",
       "review_required": true,
-      "value_score": 8,
-      "checked_at": "2026-11-30T12:27:20+09:00"
+      "value_score": 7,
+      "checked_at": "2026-12-01T19:58:08+09:00"
     },
     {
       "id": "auto-11e007cce83fc4f242",
@@ -7485,8 +7417,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020072",
       "review_required": true,
-      "value_score": 8,
-      "checked_at": "2026-11-30T12:27:23+09:00"
+      "value_score": 7,
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "auto-33bd53a76d8681f349",
@@ -7502,8 +7434,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020095",
       "review_required": true,
-      "value_score": 7,
-      "checked_at": "2026-11-30T12:27:23+09:00"
+      "value_score": 6,
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "auto-ee499a41264fc7a50b",
@@ -7519,8 +7451,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020006",
       "review_required": true,
-      "value_score": 21,
-      "checked_at": "2026-11-30T12:27:15+09:00"
+      "value_score": 20,
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-c021395158c42b210c",
@@ -7536,8 +7468,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020114",
       "review_required": true,
-      "value_score": 15,
-      "checked_at": "2026-11-30T12:27:15+09:00"
+      "value_score": 14,
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-6ba16c23ef5518242e",
@@ -7553,8 +7485,25 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2019188",
       "review_required": true,
-      "value_score": 14,
-      "checked_at": "2026-11-30T12:27:15+09:00"
+      "value_score": 13,
+      "checked_at": "2026-12-01T19:58:05+09:00"
+    },
+    {
+      "id": "auto-018869e6b36192bfaf",
+      "title": "시세 60~70%, 최장 14년! 신혼부부 '미리내집' 128세대 모집",
+      "region": "서울",
+      "category": "주거",
+      "status": "확인필요",
+      "summary": "시세 60~70% 임대료…8월 31일부터 인터넷 청약 서울시가 신혼부부의 주거 부담을 덜고 안정적인 보금자리를 마련할 수 있도록 2026년 제1차 ‘일반주택형 미리내집’(신혼·신생아매입임대주택Ⅱ) 128세대​를 공급한다. 8월 14일 입주자 모집 공고를 내고, 인터넷 청약 접수는 8월 31일부터 9월 2일까지 진행한다. ‘일반주택형 미리내집’은 SH가 매입한 오피스텔, 도시형생활주택, 다가구주택 등을 신혼부부 등에게 시세보다 저렴하게 공급하는 매입임대주택이다. ",
+      "eligibility": "은 무주택 신혼부부·예비부부 등이며 임대료는 시세의 60~70% 수준이다",
+      "benefit": "공식 공고에서 지원내용 확인",
+      "period": "8월 31일부터 9월 2일까지",
+      "apply_method": "공식 신청처 확인",
+      "source_name": "내 손안에 서울",
+      "url": "https://mediahub.seoul.go.kr/archives/2019069",
+      "review_required": true,
+      "value_score": 13,
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-ea6ca01c205232099d",
@@ -7570,8 +7519,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020116",
       "review_required": true,
-      "value_score": 12,
-      "checked_at": "2026-11-30T12:27:18+09:00"
+      "value_score": 11,
+      "checked_at": "2026-12-01T19:58:08+09:00"
     },
     {
       "id": "auto-a256f4aec100242e77",
@@ -7587,8 +7536,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2019507",
       "review_required": true,
-      "value_score": 11,
-      "checked_at": "2026-11-30T12:27:23+09:00"
+      "value_score": 10,
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "auto-0da427646ae59c013d",
@@ -7604,25 +7553,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2018574",
       "review_required": true,
-      "value_score": 11,
-      "checked_at": "2026-11-30T12:27:18+09:00"
-    },
-    {
-      "id": "auto-018869e6b36192bfaf",
-      "title": "시세 60~70%, 최장 14년! 신혼부부 '미리내집' 128세대 모집",
-      "region": "서울",
-      "category": "주거",
-      "status": "확인필요",
-      "summary": "시세 60~70% 임대료…8월 31일부터 인터넷 청약 서울시가 신혼부부의 주거 부담을 덜고 안정적인 보금자리를 마련할 수 있도록 2026년 제1차 ‘일반주택형 미리내집’(신혼·신생아매입임대주택Ⅱ) 128세대​를 공급한다. 8월 14일 입주자 모집 공고를 내고, 인터넷 청약 접수는 8월 31일부터 9월 2일까지 진행한다. ‘일반주택형 미리내집’은 SH가 매입한 오피스텔, 도시형생활주택, 다가구주택 등을 신혼부부 등에게 시세보다 저렴하게 공급하는 매입임대주택이다. ",
-      "eligibility": "신혼부부·예비 신혼부부·혼인 가구·신생아 가구·한부모가족 ○ 신청 자격 : 공고일 기준 무주택세대 구성원으로 아래의 기준을 충족하는 자 ※소득기준 : 도시근로자 가구원수별 월평균소득의 130%(맞벌이 200%) 이하 ※자산기준 : 총 자산가액 3억 6,200만원 이하 ○ 청약 접수 : 8",
-      "benefit": "공식 공고에서 지원내용 확인",
-      "period": "8월 31일부터 9월 2일까지",
-      "apply_method": "공식 신청처 확인",
-      "source_name": "내 손안에 서울",
-      "url": "https://mediahub.seoul.go.kr/archives/2019069",
-      "review_required": true,
-      "value_score": 11,
-      "checked_at": "2026-11-30T12:27:29+09:00"
+      "value_score": 10,
+      "checked_at": "2026-12-01T19:58:07+09:00"
     },
     {
       "id": "auto-bc23ad1940c68fba7a",
@@ -7638,8 +7570,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2019991",
       "review_required": true,
-      "value_score": 9,
-      "checked_at": "2026-11-30T12:27:24+09:00"
+      "value_score": 8,
+      "checked_at": "2026-12-01T19:58:11+09:00"
     },
     {
       "id": "auto-479b32f054a5caa6ae",
@@ -7655,8 +7587,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020007",
       "review_required": true,
-      "value_score": 16,
-      "checked_at": "2026-11-30T12:27:15+09:00"
+      "value_score": 15,
+      "checked_at": "2026-12-01T19:58:06+09:00"
     },
     {
       "id": "auto-359a144732c789c55d",
@@ -7672,8 +7604,25 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020008",
       "review_required": true,
-      "value_score": 16,
-      "checked_at": "2026-11-30T12:27:18+09:00"
+      "value_score": 15,
+      "checked_at": "2026-12-01T19:58:08+09:00"
+    },
+    {
+      "id": "auto-82332b912475354346",
+      "title": "전월세 계약, 아는 만큼 안전하다! 청년 전세사기예방 설명회",
+      "region": "서울",
+      "category": "주거",
+      "status": "확인필요",
+      "summary": "12월 1일 올해 마지막 전세사기예방 현장설명회 연말·연초 이사철을 앞두고 전월세 계약을 준비하는 청년들이 계약 전 위험요소를 확인하고, 전문가 상담도 받을 수 있는 자리가 마련된다. 서울시는 12월 1일 저녁 7시 서울광역청년센터에서 올해 마지막 청년 전세사기피해예방 현장설명회를 개최한다. 이번 설명회에서는 전월세 계약 전 확인사항부터 계약서 작성 시 유의점, 보증금 보호 방법까지 실제 사례를 중심으로 알기 쉽게 안내한다. 변호사와 피해상담 공무원이 현장에서 ",
+      "eligibility": "공식 공고에서 자격 확인",
+      "benefit": "설명회는 특강, 변호사·피해상담 공무원 1:1 상담, 주거지원 정책 안내로 진행하며 신청은 11월 18~20일 가능하다.",
+      "period": "공식 공고 확인",
+      "apply_method": "공식 신청처 확인",
+      "source_name": "내 손안에 서울",
+      "url": "https://mediahub.seoul.go.kr/archives/2020084",
+      "review_required": true,
+      "value_score": 14,
+      "checked_at": "2026-12-01T19:58:05+09:00"
     },
     {
       "id": "auto-f0f6368af97333f085",
@@ -7689,8 +7638,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020048",
       "review_required": true,
-      "value_score": 11,
-      "checked_at": "2026-11-30T12:27:20+09:00"
+      "value_score": 10,
+      "checked_at": "2026-12-01T19:58:08+09:00"
     },
     {
       "id": "auto-b8cf3ce0811986f5b8",
@@ -7706,42 +7655,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020140",
       "review_required": true,
-      "value_score": 9,
-      "checked_at": "2026-11-30T12:27:23+09:00"
-    },
-    {
-      "id": "auto-ff767863762f1e6790",
-      "title": "오늘 점심은 여기다! 강남·서초권 6천 원대 가성비 구내식당 탐방",
-      "region": "전남광주통합특별시",
-      "category": "주거",
-      "status": "확인필요",
-      "summary": "더 쾌적해진 '국립중앙도서관', 고층뷰 탁 트인 '서울강남우체국'…알짜 구내식당 현장 취재 점심 한 끼에 1만 원을 훌쩍 넘기는 고물가 시대, 직장인과 학생들의 발걸음은 한층 무겁다. 특히 높은 임대료와 솟구치는 물가로 유명한 강남·서초권 일대에서 합리적인 가격의 식당을 찾기란 하늘의 별 따기와 같다. 식사 때마다 얇아진 지갑을 열며 깊은 한숨을 쉬는 이들이 늘어가는 가운데, 발품을 조금만 팔면 부담 없는 가격에 든든하고 정갈한 한 끼를 해결할 수 있는 공공기관",
-      "eligibility": "공식 공고에서 자격 확인",
-      "benefit": "서초동 국립중앙도서관 사서연수관 구내식당은 2026년 10월 초 재개장해 중식만 6,000원대에 제공하고, 서울강남우체국 구내식당도 12층에서 외부인에게 6,000원대 백반을 판다.",
-      "period": "공식 공고 확인",
-      "apply_method": "공식 신청처 확인",
-      "source_name": "내 손안에 서울",
-      "url": "https://mediahub.seoul.go.kr/archives/2019963",
-      "review_required": true,
       "value_score": 8,
-      "checked_at": "2026-11-30T12:27:26+09:00"
-    },
-    {
-      "id": "auto-7684b5a88fdc00e88e",
-      "title": "'땡겨요' 25% 혜택 받자! 서울사랑상품권 페이백 UP",
-      "region": "서울",
-      "category": "주거",
-      "status": "확인필요",
-      "summary": "11월 9일부터 결제 페이백 5%p 상향 외식비와 배달비 부담을 덜어줄 풍성한 할인 혜택이 시작된다. 서울시 공공배달앱 ‘서울배달+땡겨요’는 11월 9일부터 상품권 페이백을 확대하고, 쿠폰 증정 이벤트도 진행한다. 서울사랑상품권으로 결제하면 구매 할인과 페이백을 합쳐 25% 상당의 혜택을 받을 수 있으며, 각종 쿠폰 할인까지 추가로 누릴 수 있다.상품권 할인과 페이백 합쳐 25% 혜택 적용 11월 9일부터 ‘서울배달+땡겨요’에서 사용할 수 있는 ‘자치구 땡겨요상",
-      "eligibility": "공식 공고에서 자격 확인",
-      "benefit": "상품권 구매 선할인과 결합해 총 25%의 절감 혜택을 제공하며, 상품권 10만 원 이상 구매 시 6,000원 쿠폰도 지급한다.",
-      "period": "공식 공고 확인",
-      "apply_method": "공식 신청처 확인",
-      "source_name": "내 손안에 서울",
-      "url": "https://mediahub.seoul.go.kr/archives/2019980",
-      "review_required": true,
-      "value_score": 8,
-      "checked_at": "2026-11-30T12:27:27+09:00"
+      "checked_at": "2026-12-01T19:58:10+09:00"
     },
     {
       "id": "auto-d6afe9f8709aed47fd",
@@ -7758,7 +7673,24 @@
       "url": "https://mediahub.seoul.go.kr/archives/2019917",
       "review_required": true,
       "value_score": 7,
-      "checked_at": "2026-11-30T12:27:26+09:00"
+      "checked_at": "2026-12-01T19:58:12+09:00"
+    },
+    {
+      "id": "auto-ff767863762f1e6790",
+      "title": "오늘 점심은 여기다! 강남·서초권 6천 원대 가성비 구내식당 탐방",
+      "region": "전남광주통합특별시",
+      "category": "주거",
+      "status": "확인필요",
+      "summary": "더 쾌적해진 '국립중앙도서관', 고층뷰 탁 트인 '서울강남우체국'…알짜 구내식당 현장 취재 점심 한 끼에 1만 원을 훌쩍 넘기는 고물가 시대, 직장인과 학생들의 발걸음은 한층 무겁다. 특히 높은 임대료와 솟구치는 물가로 유명한 강남·서초권 일대에서 합리적인 가격의 식당을 찾기란 하늘의 별 따기와 같다. 식사 때마다 얇아진 지갑을 열며 깊은 한숨을 쉬는 이들이 늘어가는 가운데, 발품을 조금만 팔면 부담 없는 가격에 든든하고 정갈한 한 끼를 해결할 수 있는 공공기관",
+      "eligibility": "공식 공고에서 자격 확인",
+      "benefit": "서초동 국립중앙도서관 사서연수관 구내식당은 2026년 10월 초 재개장해 중식만 6,000원대에 제공하고, 서울강남우체국 구내식당도 12층에서 외부인에게 6,000원대 백반을 판다.",
+      "period": "공식 공고 확인",
+      "apply_method": "공식 신청처 확인",
+      "source_name": "내 손안에 서울",
+      "url": "https://mediahub.seoul.go.kr/archives/2019963",
+      "review_required": true,
+      "value_score": 7,
+      "checked_at": "2026-12-01T19:58:13+09:00"
     },
     {
       "id": "auto-88321d260c9f1cfdde",
@@ -7775,24 +7707,24 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020107",
       "review_required": true,
       "value_score": 7,
-      "checked_at": "2026-11-30T12:27:21+09:00"
+      "checked_at": "2026-12-01T19:58:09+09:00"
     },
     {
-      "id": "auto-82332b912475354346",
-      "title": "전월세 계약, 아는 만큼 안전하다! 청년 전세사기예방 설명회",
+      "id": "auto-7684b5a88fdc00e88e",
+      "title": "'땡겨요' 25% 혜택 받자! 서울사랑상품권 페이백 UP",
       "region": "서울",
       "category": "주거",
       "status": "확인필요",
-      "summary": "12월 1일 올해 마지막 전세사기예방 현장설명회 연말·연초 이사철을 앞두고 전월세 계약을 준비하는 청년들이 계약 전 위험요소를 확인하고, 전문가 상담도 받을 수 있는 자리가 마련된다. 서울시는 12월 1일 저녁 7시 서울광역청년센터에서 올해 마지막 청년 전세사기피해예방 현장설명회를 개최한다. 이번 설명회에서는 전월세 계약 전 확인사항부터 계약서 작성 시 유의점, 보증금 보호 방법까지 실제 사례를 중심으로 알기 쉽게 안내한다. 변호사와 피해상담 공무원이 현장에서 ",
+      "summary": "11월 9일부터 결제 페이백 5%p 상향 외식비와 배달비 부담을 덜어줄 풍성한 할인 혜택이 시작된다. 서울시 공공배달앱 ‘서울배달+땡겨요’는 11월 9일부터 상품권 페이백을 확대하고, 쿠폰 증정 이벤트도 진행한다. 서울사랑상품권으로 결제하면 구매 할인과 페이백을 합쳐 25% 상당의 혜택을 받을 수 있으며, 각종 쿠폰 할인까지 추가로 누릴 수 있다.상품권 할인과 페이백 합쳐 25% 혜택 적용 11월 9일부터 ‘서울배달+땡겨요’에서 사용할 수 있는 ‘자치구 땡겨요상",
       "eligibility": "공식 공고에서 자격 확인",
-      "benefit": "변호사와 피해상담 공무원이 현장에서 1:1 맞춤 상담도 제공해 청년들의 개별 계약 고민과 전세사기 피해 대응을 돕는다.계약 전 확인부터 보증금 보호까지… 실전형 예방교육 현장 설명회는 전세사기 예방 특강, 변호사·피해상담 공무원 1:1 맞춤 상담, 서울시 주거지원 정책 안내 3개 프로그램으로 진행한다.",
+      "benefit": "상품권 구매 선할인과 결합해 총 25%의 절감 혜택을 제공하며, 상품권 10만 원 이상 구매 시 6,000원 쿠폰도 지급한다.",
       "period": "공식 공고 확인",
       "apply_method": "공식 신청처 확인",
       "source_name": "내 손안에 서울",
-      "url": "https://mediahub.seoul.go.kr/archives/2020084",
+      "url": "https://mediahub.seoul.go.kr/archives/2019980",
       "review_required": true,
-      "value_score": 10,
-      "checked_at": "2026-11-30T12:27:29+09:00"
+      "value_score": 7,
+      "checked_at": "2026-12-01T19:58:13+09:00"
     },
     {
       "id": "auto-23546017ba8fd989f9",
@@ -7808,8 +7740,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2018610",
       "review_required": true,
-      "value_score": 6,
-      "checked_at": "2026-11-30T12:27:26+09:00"
+      "value_score": 5,
+      "checked_at": "2026-12-01T19:58:12+09:00"
     },
     {
       "id": "gov24-7f8329fb7e0933c493",
