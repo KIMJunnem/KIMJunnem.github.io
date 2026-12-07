@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T20:05:17+09:00",
-  "policy_count": 453,
+  "updated_at": "2026-12-07T12:32:29+09:00",
+  "policy_count": 451,
   "sources": [
     "경기민원24",
     "광주청년통합플랫폼",
@@ -26,7 +26,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=853",
       "review_required": false,
       "value_score": 20,
-      "checked_at": "2026-12-04T20:03:44+09:00"
+      "checked_at": "2026-12-07T12:30:40+09:00"
     },
     {
       "id": "gov24-88f73778563d4e1fcf",
@@ -403,7 +403,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=803",
       "review_required": false,
       "value_score": 11,
-      "checked_at": "2026-12-04T20:03:55+09:00"
+      "checked_at": "2026-12-07T12:30:47+09:00"
     },
     {
       "id": "gov24-dee88cee1e0f31c728",
@@ -1284,7 +1284,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=929",
       "review_required": false,
       "value_score": 9,
-      "checked_at": "2026-12-04T20:03:54+09:00"
+      "checked_at": "2026-12-07T12:30:47+09:00"
     },
     {
       "id": "auto-4b62362ffd2e968225",
@@ -1301,7 +1301,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=945",
       "review_required": false,
       "value_score": 9,
-      "checked_at": "2026-12-04T20:03:51+09:00"
+      "checked_at": "2026-12-07T12:30:45+09:00"
     },
     {
       "id": "gov24-2cd6faf831f74bc667",
@@ -3356,23 +3356,6 @@
       "service_id": "315000000269"
     },
     {
-      "id": "auto-35b1288a4ce98e8f30",
-      "title": "접수중 전세피해 가구 긴급생계비 지원 > 2026.01.02(금) ~ 사업 소진시 까지 온라인 접수 오프라인 접수",
-      "region": "전남광주통합특별시",
-      "category": "주거",
-      "status": "신청가능",
-      "summary": "혜택: 지원 내용 ○",
-      "eligibility": "신청대상자 ○ (지역조건) 전세피해주택 소재지가 경기도 (ex) 경기도 소재 주택에서 피해를 입은 임차인이 타 시ㆍ도로 전출 ☞ 지원 ○ 타 시ㆍ도에서 전세피해를 입고 경기도로 전입 ☞ 지원 X ○ (자격조건) 전세피해자(외국인 포함) ※ 전세피해자 : 전세사기피해자특별법에 따라 전세사기피해자등 결정통보를 받은자 또는 주택도시보증공사로부터 전세피해확인서를 발급 받은 자 ○ 긴급생계비 및 긴급",
-      "benefit": "지원 내용 ○",
-      "period": "사업 소진시 까지 온라인 접수 오프라인 접수 ‘크롬’ 또는 ‘엣지‘ 브라우저로 신청 권장 신청하기 키",
-      "apply_method": "온라인 접수 오프라인 접수 ‘크롬’ 또는 ‘엣지‘ 브라우저로 신청 권장 신청하기 키보드 보안 프로그램 적용 ※ 안전한 경기민원24 서비스 이용을 위해 키보드 보안 프로그램 적용을 권장합니다",
-      "source_name": "경기민원24",
-      "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=867",
-      "review_required": false,
-      "value_score": 17,
-      "checked_at": "2026-12-04T20:03:50+09:00"
-    },
-    {
       "id": "gov24-30c9abad014fd51946",
       "title": "초·중·고 교육비 지원",
       "summary": "○ 고교 학비 (입학금, 수업료, 학교운영지원비) ○ 학교급식비 ○ 교육정보화지원비",
@@ -3482,7 +3465,7 @@
     },
     {
       "id": "auto-3675b23019e6e87ed9",
-      "title": "접수중 D-7 2026년 대안교육기관 등 학생 교복지원 > 2026.03.09(월) ~ 2026.12.11 (금) 온라인 접수 오프라인 접수",
+      "title": "접수중 D-4 2026년 대안교육기관 등 학생 교복지원 > 2026.03.09(월) ~ 2026.12.11 (금) 온라인 접수 오프라인 접수",
       "region": "전남광주통합특별시",
       "category": "금융",
       "status": "신청가능",
@@ -3495,7 +3478,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=939",
       "review_required": false,
       "value_score": 11,
-      "checked_at": "2026-12-04T20:03:55+09:00"
+      "checked_at": "2026-12-07T12:30:46+09:00"
     },
     {
       "id": "auto-da76cf72bf4d183821",
@@ -3512,7 +3495,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=854",
       "review_required": false,
       "value_score": 10,
-      "checked_at": "2026-12-04T20:03:55+09:00"
+      "checked_at": "2026-12-07T12:30:45+09:00"
     },
     {
       "id": "gov24-c52a5075b5f9cf9558",
@@ -3637,7 +3620,7 @@
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=936",
       "review_required": false,
       "value_score": 8,
-      "checked_at": "2026-12-04T20:03:55+09:00"
+      "checked_at": "2026-12-07T12:30:47+09:00"
     },
     {
       "id": "gov24-d6ed0436f5ec4db48a",
@@ -3744,7 +3727,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": false,
       "value_score": 6,
-      "checked_at": "2026-12-04T20:03:43+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3761,24 +3744,24 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": false,
       "value_score": 6,
-      "checked_at": "2026-12-04T20:03:43+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-f078f130e48e14bc1d",
-      "title": "접수중 2027년 경기 아이키움지원금 > 2026.12.01(화) ~ 2026.12.15 (화) 온라인 접수",
+      "title": "접수중 D-8 2027년 경기 아이키움지원금 > 2026.12.01(화) ~ 2026.12.15 (화) 온라인 접수",
       "region": "경기",
       "category": "복지",
       "status": "신청가능",
-      "summary": "혜택: 접수중 2027년 경기 아이키움지원금 > 2026.12.01(화) ~ 2026.12.15 (화) 온라인 접수",
+      "summary": "혜택: 접수중 D-8 2027년 경기 아이키움지원금 > 2026.12.01(화) ~ 2026.12.15 (화) 온라인 접수",
       "eligibility": "공식 공고에서 자격 확인",
-      "benefit": "접수중 2027년 경기 아이키움지원금 > 2026.12.01(화) ~ 2026.12.15 (화) 온라인 접수",
+      "benefit": "접수중 D-8 2027년 경기 아이키움지원금 > 2026.12.01(화) ~ 2026.12.15 (화) 온라인 접수",
       "period": "2026.12.01(화) ~ 2026.12.15",
       "apply_method": "온라인 접수",
       "source_name": "경기민원24",
       "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=931",
       "review_required": false,
       "value_score": 4,
-      "checked_at": "2026-12-04T20:04:06+09:00"
+      "checked_at": "2026-12-07T12:31:01+09:00"
     },
     {
       "id": "gov24-8c0d2b4c13a58d0f73",
@@ -3835,6 +3818,23 @@
       "service_id": "317000000368"
     },
     {
+      "id": "auto-35b1288a4ce98e8f30",
+      "title": "접수중 전세피해 가구 긴급생계비 지원 > 2026.01.02(금) ~ 사업 소진시 까지 온라인 접수 오프라인 접수",
+      "region": "전남광주통합특별시",
+      "category": "주거",
+      "status": "신청가능",
+      "summary": "혜택: 지원 내용 ○",
+      "eligibility": "신청대상자 ○ (지역조건) 전세피해주택 소재지가 경기도 (ex) 경기도 소재 주택에서 피해를 입은 임차인이 타 시ㆍ도로 전출 ☞ 지원 ○ 타 시ㆍ도에서 전세피해를 입고 경기도로 전입 ☞ 지원 X ○ (자격조건) 전세피해자(외국인 포함) ※ 전세피해자 : 전세사기피해자특별법에 따라 전세사기피해자등 결정통보를 받은자 또는 주택도시보증공사로부터 전세피해확인서를 발급 받은 자 ○ 긴급생계비 및 긴급",
+      "benefit": "지원 내용 ○",
+      "period": "사업 소진시 까지 ‘크롬’ 또는 ‘엣지‘ 브라우저로 신청 권장 신청하기 키보드 보안 프로그램 적용 ※",
+      "apply_method": "방문 신청 또는 온라인 신청 * 주소 : 경기도 수원시 영통구 도청로 50, 복합시설관 1층(경기도 전세피해 및 예방지원센터) ** 등기접수시에는 전화 등의 방법으로 본인 확인 절차가 발생할 수 있음 제출서류 행정정보공동이용",
+      "source_name": "경기민원24",
+      "url": "https://gg24.gg.go.kr/svcreqst/selectSvcReqst.do?svc_seq=867",
+      "review_required": true,
+      "value_score": 17,
+      "checked_at": "2026-12-07T12:30:44+09:00"
+    },
+    {
       "id": "auto-e23e0a2f11277425bb",
       "title": "일자리 [고용노동부]2026년 청년일자리도약장려금 (구)광주광역시",
       "region": "전남광주통합특별시",
@@ -3849,7 +3849,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 13,
-      "checked_at": "2026-12-04T20:03:38+09:00"
+      "checked_at": "2026-12-07T12:30:36+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3866,7 +3866,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 11,
-      "checked_at": "2026-12-04T20:03:38+09:00"
+      "checked_at": "2026-12-07T12:30:36+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3883,7 +3883,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 9,
-      "checked_at": "2026-12-04T20:03:41+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3900,7 +3900,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 9,
-      "checked_at": "2026-12-04T20:03:41+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3917,7 +3917,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 7,
-      "checked_at": "2026-12-04T20:03:41+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3934,7 +3934,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 7,
-      "checked_at": "2026-12-04T20:03:41+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3951,7 +3951,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 6,
-      "checked_at": "2026-12-04T20:03:43+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3968,7 +3968,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 3,
-      "checked_at": "2026-12-04T20:03:49+09:00"
+      "checked_at": "2026-12-07T12:30:43+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -3985,7 +3985,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 3,
-      "checked_at": "2026-12-04T20:03:49+09:00"
+      "checked_at": "2026-12-07T12:30:43+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -4002,7 +4002,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 2,
-      "checked_at": "2026-12-04T20:03:51+09:00"
+      "checked_at": "2026-12-07T12:30:44+09:00"
     },
     {
       "id": "real-jngj-cert",
@@ -4034,7 +4034,7 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 19,
-      "checked_at": "2026-12-04T20:03:38+09:00"
+      "checked_at": "2026-12-07T12:30:36+09:00"
     },
     {
       "id": "auto-e23e0a2f11277425bb",
@@ -4051,7 +4051,24 @@
       "url": "https://youth.gwangju.go.kr/www/dream/policyList",
       "review_required": true,
       "value_score": 4,
-      "checked_at": "2026-12-04T20:03:46+09:00"
+      "checked_at": "2026-12-07T12:30:40+09:00"
+    },
+    {
+      "id": "auto-800265ca50976b183f",
+      "title": "우리 회사에 청년 인재가 온다! '서울영커리언스' 참여기업 모집",
+      "region": "서울",
+      "category": "주거",
+      "status": "신청가능",
+      "summary": "12월 18일까지 모집 서울시가 2027년 서울영커리언스 인턴십에 함께할 기업 300곳을 모집한다. 선정된 기업에는 서울시에서 청년 인턴 매칭, 인턴 교육, 인턴 실습지원비 일부 및 운영 경비를 지원한다. 서울영커리언스 대학 재학생 중심으로 직무탐색과 실무프로젝트, 직무실습, 취업 연계를 촘촘하게 지원하는 서울 청년을 위한 5단계* 커리어 프로그램이다. *캠프(직무탐색), 챌린지(실무프로젝트), 인턴십(직무실습), 점프업(취업연계) 서울영커리언스 인턴십 참여기업",
+      "eligibility": "1학기, 여름계절학기, 2학기 총 3차례에 걸쳐 인턴십을 운영한다",
+      "benefit": "선정 기업에는 청년 인턴 매칭, 교육, 실습지원비 일부와 운영 경비를 지원하며, 최종 기업은 12월 말 확정할 예정이다.",
+      "period": "11월 30일부터 12월 18일까지",
+      "apply_method": "서울영커리언스 참여기업 온라인 접수페이지 신청 ○",
+      "source_name": "내 손안에 서울",
+      "url": "https://mediahub.seoul.go.kr/archives/2020200",
+      "review_required": false,
+      "value_score": 18,
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-efe43bf1dcf44594ff",
@@ -4068,24 +4085,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020225",
       "review_required": false,
       "value_score": 13,
-      "checked_at": "2026-12-04T20:03:41+09:00"
-    },
-    {
-      "id": "auto-800265ca50976b183f",
-      "title": "우리 회사에 청년 인재가 온다! '서울영커리언스' 참여기업 모집",
-      "region": "서울",
-      "category": "일자리",
-      "status": "신청가능",
-      "summary": "12월 18일까지 모집 서울시가 2027년 서울영커리언스 인턴십에 함께할 기업 300곳을 모집한다. 선정된 기업에는 서울시에서 청년 인턴 매칭, 인턴 교육, 인턴 실습지원비 일부 및 운영 경비를 지원한다. 서울영커리언스 대학 재학생 중심으로 직무탐색과 실무프로젝트, 직무실습, 취업 연계를 촘촘하게 지원하는 서울 청년을 위한 5단계* 커리어 프로그램이다. *캠프(직무탐색), 챌린지(실무프로젝트), 인턴십(직무실습), 점프업(취업연계) 서울영커리언스 인턴십 참여기업",
-      "eligibility": "1학기, 여름계절학기, 2학기 총 3차례에 걸쳐 인턴십을 운영한다",
-      "benefit": "선정된 기업에는 서울시에서 청년 인턴 매칭, 인턴 교육, 인턴 실습지원비 일부 및 운영 경비를 지원한다.",
-      "period": "11월 30일부터 12월 18일까지",
-      "apply_method": "서울영커리언스 참여기업 온라인 접수페이지 신청 ○",
-      "source_name": "내 손안에 서울",
-      "url": "https://mediahub.seoul.go.kr/archives/2020200",
-      "review_required": false,
-      "value_score": 11,
-      "checked_at": "2026-12-04T20:03:54+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-62d6ce9498bc0e039a",
@@ -4102,7 +4102,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2018851",
       "review_required": false,
       "value_score": 7,
-      "checked_at": "2026-12-04T20:03:46+09:00"
+      "checked_at": "2026-12-07T12:30:43+09:00"
     },
     {
       "id": "auto-7de8cc85ba959a7eda",
@@ -4119,7 +4119,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2019652",
       "review_required": false,
       "value_score": 7,
-      "checked_at": "2026-12-04T20:03:52+09:00"
+      "checked_at": "2026-12-07T12:30:45+09:00"
     },
     {
       "id": "auto-daf15f0bf69fc65b4b",
@@ -4136,7 +4136,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2019387",
       "review_required": false,
       "value_score": 6,
-      "checked_at": "2026-12-04T20:03:46+09:00"
+      "checked_at": "2026-12-07T12:30:42+09:00"
     },
     {
       "id": "real-gg-youth-futureplus",
@@ -7268,23 +7268,6 @@
       "service_id": "323000000135"
     },
     {
-      "id": "auto-61cea63f0c078cca49",
-      "title": "사회복지시설 구인정보(한국사회보장정보원)",
-      "region": "서울",
-      "category": "일자리",
-      "status": "확인필요",
-      "summary": "한국사회보장정보원에서 제공하는 사회복지시설정보서비스의 시설별 구인정보 조회 API를 활용하여 서울특별시 내에 위치한 사회복지시설의 채용 및 구인 정보를 선별하여 제공하는 데이터입니다. 본 데이터는 모집직종, 채용인원, 근무조건, 접수기간 등 시설별 채용 관련 정보를 포함하고 있어 사회복지 분야 취업을 희망하는 구직자에게 유용한 정보를 제공합니다. 또한 서울시 내 복지시설 인력 수요 파악, 복지 인력 수급 분석, 고용정책 수립 지원, 취업정보 제공 서비스 구축 등",
-      "eligibility": "공식 공고에서 자격 확인",
-      "benefit": "서울시 사회복지시설 구인정보(한국사회보장정보원) 한국사회보장정보원에서 제공하는 사회복지시설정보서비스의 시설별 구인정보 조회 API를 활용하여 서울특별시 내에 위치한 사회복지시설의 채용 및 구인 정보를 선별하여 제공하는 데이터입니다.",
-      "period": "등 시설별 채용 관련 정보를 포함하고 있어 사회복지 분야 취업을 희망하는 구직자에게 유용한 정보를 제공합니다. 또한 서울시 내 복지시설 인력 수요 파악, 복지 인력 수급 분석, 고용정책 수립 지원, 취업정보 제공 서비스 구축 등 다양한 분야에서 활용이 가능합니다. 해당 데이터는 공공데이",
-      "apply_method": "공식 신청처 확인",
-      "source_name": "서울 열린데이터광장",
-      "url": "/dataList/OA-23027/S/1/datasetView.do",
-      "review_required": true,
-      "value_score": 6,
-      "checked_at": "2026-12-04T20:03:41+09:00"
-    },
-    {
       "id": "auto-fbea828685095d6240",
       "title": "복지서비스 상세 정보(한국사회보장정보원)",
       "region": "서울",
@@ -7299,24 +7282,7 @@
       "url": "/dataList/OA-23014/S/1/datasetView.do",
       "review_required": true,
       "value_score": 2,
-      "checked_at": "2026-12-04T20:03:49+09:00"
-    },
-    {
-      "id": "auto-45f606960852388d7a",
-      "title": "복지서비스 목록 정보(한국사회보장정보원)",
-      "region": "서울",
-      "category": "복지",
-      "status": "확인필요",
-      "summary": "한국사회보장정보원에서 제공하는 지자체복지서비스 목록조회 API 중 서울특별시 관련 복지서비스 정보를 선별하여 제공하는 데이터입니다. 서울시 및 자치구에서 운영하는 복지서비스의 서비스명, 소관 지자체, 생애주기, 대상자, 서비스 분야, 지원내용 등 목록 정보를 확인할 수 있으며, 시민 맞춤형 복지서비스 안내, 복지정책 분석, 지역별 복지서비스 비교, 복지정보 검색 서비스 구축 등에 활용할 수 있습니다. 원천 API는 복지로 기반의 지자체 복지서비스 정보를 제공하며",
-      "eligibility": ", 선정기준,",
-      "benefit": "등 목록 정보를 확인할 수 있으며, 시민 맞춤형 복지서비스 안내, 복지정책 분석, 지역별 복지서비스 비교, 복지정보 검색 서비스 구축 등에 활용할 수 있습니다. 원천 API는 복지로 기반의 지자체 복지서비스 정보를 제공하며, 목록조회와 상세조회 기능을 통해",
-      "period": "공식 공고 확인",
-      "apply_method": "등 세부 정보 확인이 가능합니다.",
-      "source_name": "서울 열린데이터광장",
-      "url": "/dataList/OA-23013/S/1/datasetView.do",
-      "review_required": true,
-      "value_score": 2,
-      "checked_at": "2026-12-04T20:03:49+09:00"
+      "checked_at": "2026-12-07T12:30:43+09:00"
     },
     {
       "id": "auto-e9e4e25fe686c7507a",
@@ -7332,8 +7298,8 @@
       "source_name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2018691",
       "review_required": true,
-      "value_score": 24,
-      "checked_at": "2026-12-04T20:03:54+09:00"
+      "value_score": 27,
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-003cc1f1a1fe01888d",
@@ -7350,7 +7316,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2019098",
       "review_required": true,
       "value_score": 16,
-      "checked_at": "2026-12-04T20:03:40+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-82bacc88ae2d1c77af",
@@ -7367,7 +7333,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2018622",
       "review_required": true,
       "value_score": 6,
-      "checked_at": "2026-12-04T20:03:50+09:00"
+      "checked_at": "2026-12-07T12:30:44+09:00"
     },
     {
       "id": "auto-727e8af5f0fef80670",
@@ -7384,7 +7350,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020188",
       "review_required": true,
       "value_score": 19,
-      "checked_at": "2026-12-04T20:03:42+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-3d206e9b6082724f9a",
@@ -7401,7 +7367,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020029",
       "review_required": true,
       "value_score": 14,
-      "checked_at": "2026-12-04T20:03:40+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-018869e6b36192bfaf",
@@ -7418,7 +7384,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2019069",
       "review_required": true,
       "value_score": 14,
-      "checked_at": "2026-12-04T20:03:40+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-92648aa3e3dcd43b00",
@@ -7435,7 +7401,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020139",
       "review_required": true,
       "value_score": 14,
-      "checked_at": "2026-12-04T20:03:46+09:00"
+      "checked_at": "2026-12-07T12:30:41+09:00"
     },
     {
       "id": "auto-bed42b0dbabb2f47b7",
@@ -7452,7 +7418,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020169",
       "review_required": true,
       "value_score": 10,
-      "checked_at": "2026-12-04T20:03:43+09:00"
+      "checked_at": "2026-12-07T12:30:40+09:00"
     },
     {
       "id": "auto-57a4636c14a5f4357e",
@@ -7469,7 +7435,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2019138",
       "review_required": true,
       "value_score": 8,
-      "checked_at": "2026-12-04T20:03:43+09:00"
+      "checked_at": "2026-12-07T12:30:40+09:00"
     },
     {
       "id": "auto-179f519b55451b424d",
@@ -7486,7 +7452,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020236",
       "review_required": true,
       "value_score": 8,
-      "checked_at": "2026-12-04T20:03:46+09:00"
+      "checked_at": "2026-12-07T12:30:41+09:00"
     },
     {
       "id": "auto-5dbc5e0e7fb214f7b9",
@@ -7503,7 +7469,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020094",
       "review_required": true,
       "value_score": 7,
-      "checked_at": "2026-12-04T20:03:46+09:00"
+      "checked_at": "2026-12-07T12:30:42+09:00"
     },
     {
       "id": "auto-11e007cce83fc4f242",
@@ -7520,7 +7486,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020072",
       "review_required": true,
       "value_score": 7,
-      "checked_at": "2026-12-04T20:03:48+09:00"
+      "checked_at": "2026-12-07T12:30:43+09:00"
     },
     {
       "id": "auto-33bd53a76d8681f349",
@@ -7537,7 +7503,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020095",
       "review_required": true,
       "value_score": 6,
-      "checked_at": "2026-12-04T20:03:48+09:00"
+      "checked_at": "2026-12-07T12:30:43+09:00"
     },
     {
       "id": "auto-c021395158c42b210c",
@@ -7554,7 +7520,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020114",
       "review_required": true,
       "value_score": 14,
-      "checked_at": "2026-12-04T20:03:43+09:00"
+      "checked_at": "2026-12-07T12:30:40+09:00"
     },
     {
       "id": "auto-6ba16c23ef5518242e",
@@ -7571,7 +7537,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2019188",
       "review_required": true,
       "value_score": 13,
-      "checked_at": "2026-12-04T20:03:41+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-ea6ca01c205232099d",
@@ -7588,7 +7554,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020116",
       "review_required": true,
       "value_score": 11,
-      "checked_at": "2026-12-04T20:03:43+09:00"
+      "checked_at": "2026-12-07T12:30:40+09:00"
     },
     {
       "id": "auto-a256f4aec100242e77",
@@ -7605,7 +7571,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2019507",
       "review_required": true,
       "value_score": 10,
-      "checked_at": "2026-12-04T20:03:49+09:00"
+      "checked_at": "2026-12-07T12:30:43+09:00"
     },
     {
       "id": "auto-bc23ad1940c68fba7a",
@@ -7622,7 +7588,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2019991",
       "review_required": true,
       "value_score": 8,
-      "checked_at": "2026-12-04T20:03:51+09:00"
+      "checked_at": "2026-12-07T12:30:45+09:00"
     },
     {
       "id": "auto-5dd0f3d357e1b48a98",
@@ -7639,7 +7605,24 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020222",
       "review_required": true,
       "value_score": 19,
-      "checked_at": "2026-12-04T20:03:41+09:00"
+      "checked_at": "2026-12-07T12:30:38+09:00"
+    },
+    {
+      "id": "auto-479b32f054a5caa6ae",
+      "title": "아이와 가족의 행복을 위한 서울의 변화…저출생 성과공유회",
+      "region": "서울",
+      "category": "주거",
+      "status": "확인필요",
+      "summary": "시민들과 함께한 서울시 저출생 대응정책 성과공유회 현장 저출생 문제가 우리 사회의 중요한 과제로 떠오른 가운데, 아이를 낳고 키우는 과정에서 시민들이 실제로 어떤 도움을 받고 있을까? 서울시가 지난 4년간 추진해 온 저출생 대응정책의 성과를 시민들과 나누고 앞으로의 계획을 소개하는 자리를 마련했다. 11월 10일 화요일 오전 10시, 서울시청 지하 1층 서울갤러리에서 열린 ‘서울시 저출생 대응정책 성과공유회’에 다녀왔다. 이날 행사에는 아이와 함께 방문한 가족부",
+      "eligibility": "공식 공고에서 자격 확인",
+      "benefit": "난임 시술비 지원, 산후조리경비, 키즈카페, 돌봄, 주거 지원 등의 성과가 소개됐으며 시민 토크콘서트도 진행했다.",
+      "period": "공식 공고 확인",
+      "apply_method": "공식 신청처 확인",
+      "source_name": "내 손안에 서울",
+      "url": "https://mediahub.seoul.go.kr/archives/2020007",
+      "review_required": true,
+      "value_score": 15,
+      "checked_at": "2026-12-07T12:30:38+09:00"
     },
     {
       "id": "auto-359a144732c789c55d",
@@ -7656,7 +7639,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020008",
       "review_required": true,
       "value_score": 15,
-      "checked_at": "2026-12-04T20:03:43+09:00"
+      "checked_at": "2026-12-07T12:30:40+09:00"
     },
     {
       "id": "auto-82332b912475354346",
@@ -7673,24 +7656,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020084",
       "review_required": true,
       "value_score": 14,
-      "checked_at": "2026-12-04T20:03:43+09:00"
-    },
-    {
-      "id": "auto-479b32f054a5caa6ae",
-      "title": "아이와 가족의 행복을 위한 서울의 변화…저출생 성과공유회",
-      "region": "서울",
-      "category": "주거",
-      "status": "확인필요",
-      "summary": "시민들과 함께한 서울시 저출생 대응정책 성과공유회 현장 저출생 문제가 우리 사회의 중요한 과제로 떠오른 가운데, 아이를 낳고 키우는 과정에서 시민들이 실제로 어떤 도움을 받고 있을까? 서울시가 지난 4년간 추진해 온 저출생 대응정책의 성과를 시민들과 나누고 앞으로의 계획을 소개하는 자리를 마련했다. 11월 10일 화요일 오전 10시, 서울시청 지하 1층 서울갤러리에서 열린 ‘서울시 저출생 대응정책 성과공유회’에 다녀왔다. 이날 행사에는 아이와 함께 방문한 가족부",
-      "eligibility": "공식 공고에서 자격 확인",
-      "benefit": "서울시는 2022년 ‘엄마아빠 행복 프로젝트’를 시작으로 2024년 ‘탄생응원 서울 프로젝트’까지 지원 범위를 넓혀 왔다.",
-      "period": "공식 공고 확인",
-      "apply_method": "공식 신청처 확인",
-      "source_name": "내 손안에 서울",
-      "url": "https://mediahub.seoul.go.kr/archives/2020007",
-      "review_required": true,
-      "value_score": 11,
-      "checked_at": "2026-12-04T20:03:54+09:00"
+      "checked_at": "2026-12-07T12:30:40+09:00"
     },
     {
       "id": "auto-f0f6368af97333f085",
@@ -7707,7 +7673,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020048",
       "review_required": true,
       "value_score": 10,
-      "checked_at": "2026-12-04T20:03:46+09:00"
+      "checked_at": "2026-12-07T12:30:41+09:00"
     },
     {
       "id": "auto-b8cf3ce0811986f5b8",
@@ -7724,7 +7690,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020140",
       "review_required": true,
       "value_score": 9,
-      "checked_at": "2026-12-04T20:03:49+09:00"
+      "checked_at": "2026-12-07T12:30:43+09:00"
     },
     {
       "id": "auto-ff767863762f1e6790",
@@ -7741,7 +7707,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2019963",
       "review_required": true,
       "value_score": 8,
-      "checked_at": "2026-12-04T20:03:52+09:00"
+      "checked_at": "2026-12-07T12:30:45+09:00"
     },
     {
       "id": "auto-d746beed28cbc6af7c",
@@ -7758,7 +7724,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020208",
       "review_required": true,
       "value_score": 7,
-      "checked_at": "2026-12-04T20:03:52+09:00"
+      "checked_at": "2026-12-07T12:30:45+09:00"
     },
     {
       "id": "auto-88321d260c9f1cfdde",
@@ -7775,7 +7741,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2020107",
       "review_required": true,
       "value_score": 7,
-      "checked_at": "2026-12-04T20:03:47+09:00"
+      "checked_at": "2026-12-07T12:30:42+09:00"
     },
     {
       "id": "auto-23546017ba8fd989f9",
@@ -7792,7 +7758,7 @@
       "url": "https://mediahub.seoul.go.kr/archives/2018610",
       "review_required": true,
       "value_score": 6,
-      "checked_at": "2026-12-04T20:03:52+09:00"
+      "checked_at": "2026-12-07T12:30:45+09:00"
     },
     {
       "id": "gov24-7f8329fb7e0933c493",
